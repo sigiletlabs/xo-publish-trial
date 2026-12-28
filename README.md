@@ -1,2 +1,3 @@
-# xo-publish-trial
-Throwaway test repository. It will be deleted.
+# Greeter
+
+A made-up project that tests publishing.
